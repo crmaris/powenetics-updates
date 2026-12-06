@@ -15,10 +15,10 @@
       "notes": "Replaces in-app PMD flashing with PIC32UBL firmware recovery instructions and verified hex export, adds same-user Medium-integrity shared telemetry access when elevated, hardens installer staging and pre-launch SHA-256 verification, and fixes remote stale-FPS reporting, clipboard retries, RTSS fallback/overlay recovery, statistics locking, and handle cleanup."
     },
     "powenetics-v3": {
-      "version": "31.50.4",
-      "url": "https://github.com/crmaris/powenetics-updates/releases/download/v3-31.50.4/Powenetics_V3_31.50.4_win-x64_setup.exe",
-      "sha256": "9A3703DB53FCDA8DB4560D4CA7ED4C088C5F34C55BF5745B9692EDE20F406AD1",
-      "notes": "Fixes launcher stdout/stderr handle inheritance so redirected clients receive EOF while the hidden app stays alive. Preserves authentication, Unicode arguments and existing elevation. Includes two-process EOF regression and actual installed simulator CLI validation. Self-contained Windows x64; unsigned packages. Physical hardware commissioning remains separate."
+      "version": "31.50.5",
+      "url": "https://github.com/crmaris/powenetics-updates/releases/download/v3-31.50.5/Powenetics_V3_31.50.5_win-x64_setup.exe",
+      "sha256": "68A105207109654CC519C530DB1BB88C03EF2186794492D16787D425372B633B",
+      "notes": "Full codebase review hardening (PR #53): WinUSB abort/write timeout, acquisition and PicoScope teardown ownership, isolated native/CSV recording with streaming log import and crash-recovery provenance, fixed analysis percentiles and contiguous Wh integration, RTSS offset 332, per-instance PresentMon sessions and delay pinning, Authenticode RDN checks, and cross-session update locks. Self-contained Windows x64; unsigned packages."
     },
     "pcue": {
       "version": "1.7.4",
