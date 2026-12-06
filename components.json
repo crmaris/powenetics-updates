@@ -9,10 +9,10 @@
   },
   "apps": {
     "powenetics-v2": {
-      "version": "22.95",
-      "url": "https://github.com/crmaris/powenetics-updates/releases/download/v2-22.95/Powenetics_V2_Setup_v22.95.exe",
-      "sha256": "B6DADCAFE0DF66B4D4CAC3D70A69D00EB6355017B1BB69D97D4023CFA901C44A",
-      "notes": "Still UNTESTED: the experimental PMD revive guide has not yet succeeded on a real board; use it entirely at your own responsibility. 22.95 adds a versioned read-only local shared-memory telemetry pool with event-driven changes, a 200 ms heartbeat and a validating PowerShell reader; it adds no external control."
+      "version": "22.96",
+      "url": "https://github.com/crmaris/powenetics-updates/releases/download/v2-22.96/Powenetics_V2_Setup_v22.96.exe",
+      "sha256": "03B8873ABA0ED549F13E26B0F964EE2FA78ADD8EC963B59E7CB652B3FE9D22C6",
+      "notes": "Replaces in-app PMD flashing with PIC32UBL firmware recovery instructions and verified hex export, adds same-user Medium-integrity shared telemetry access when elevated, hardens installer staging and pre-launch SHA-256 verification, and fixes remote stale-FPS reporting, clipboard retries, RTSS fallback/overlay recovery, statistics locking, and handle cleanup."
     },
     "powenetics-v3": {
       "version": "31.50.4",
