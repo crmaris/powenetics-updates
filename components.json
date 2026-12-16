@@ -21,10 +21,10 @@
       "notes": "Full codebase review hardening (PR #53): WinUSB abort/write timeout, acquisition and PicoScope teardown ownership, isolated native/CSV recording with streaming log import and crash-recovery provenance, fixed analysis percentiles and contiguous Wh integration, RTSS offset 332, per-instance PresentMon sessions and delay pinning, Authenticode RDN checks, and cross-session update locks. Self-contained Windows x64; unsigned packages."
     },
     "pcue": {
-      "version": "1.7.4",
-      "url": "https://github.com/crmaris/pCUE/releases/download/v1.7.4/pCUE_1.7.4_setup.exe",
-      "sha256": "1A8AAC8A4CC35AAFDCAD57A62842EE42EB0D94303A777664FA5BF0AD25C97C48",
-      "notes": "Adds the native Linux desktop and unattended updates. Installed Windows copies silently update and restart only with disconnected controllers, no RPM hold/acquisition and completed recovery. Existing shared controller revision 7 and pinned dependencies are unchanged. Unsigned installer; locally validated."
+      "version": "1.7.5",
+      "url": "https://github.com/crmaris/pCUE/releases/download/v1.7.5/pCUE_1.7.5_setup.exe",
+      "sha256": "9E3C4440C6D5C53761539EB266615A19080BBF06BB91530F17B45E5FE43E5805",
+      "notes": "Adds the RPM Logger optical tachometer as a second bench meter (Source selector; read-only towards the board, a missing reading is never 0) and restores the Cooling controllers button hidden since 1.6.9. The optical reading is not yet validated against a reference instrument. Unsigned installer; locally validated."
     },
     "win11perfwidget": {
       "version": "1.4.39",
