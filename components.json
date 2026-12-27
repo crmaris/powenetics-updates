@@ -21,9 +21,9 @@
       "notes": "Direct code audit hardening (PR #58): WinUSB active-I/O handle ref-counting and ArrayPool buffers, 20 Hz high-rate power monitoring throttle and reflection cache, HTTPS-only redirect and mandatory SHA-256 checks in updater/PawnIO, invariant timestamps and single-line .log trailer sanitization, locked/batched telemetry snapshots, relay/calibration concurrency guards, PicoScope UI close-retry, and CLI running-app detection fix. Self-contained Windows x64; unsigned packages."
     },
     "pcue": {
-      "version": "1.7.6",
-      "url": "https://github.com/crmaris/pCUE/releases/download/v1.7.6/pCUE_1.7.6_setup.exe",
-      "sha256": "82ECC79D91099E78FEC2A0689D84B492CA20433A889CC5899BC184B0FF4CBA2A",
+      "version": "1.7.7",
+      "url": "https://github.com/crmaris/pCUE/releases/download/v1.7.7/pCUE_1.7.7_setup.exe",
+      "sha256": "4782BA66F679A389F951C8FFCDBCCEEAF55C6C048A41B6961960D0B551EB32DA",
       "notes": "Code-audit reliability, thread-safety, remote stream, updater, CLI, and bench-validator fixes."
     },
     "win11perfwidget": {
@@ -39,11 +39,11 @@
       "notes": "Adds the method block (faganas-method/v1) to the read-only telemetry pool, with the auto-tune sweep as a checklist of its voltage points (plan.steps) for the lab live page; monitoring only, no command path, control behaviour unchanged."
     },
     "pcue-linux": {
-      "version": "1.7.6",
-      "url": "https://github.com/crmaris/pCUE/releases/download/v1.7.6/pcue-linux_1.7.6_amd64.deb",
-      "sha256": "8BD67099782E130C11D208F7B9B3EDA351A370E398BA586392256294E0461E5D",
-      "portableUrl": "https://github.com/crmaris/pCUE/releases/download/v1.7.6/pCUE_1.7.6_linux-x64.tar.gz",
-      "portableSha256": "40BEF36335382607321F32FA8398B213EBF81ADD13590B0925B40883CC427D66",
+      "version": "1.7.7",
+      "url": "https://github.com/crmaris/pCUE/releases/download/v1.7.7/pcue-linux_1.7.7_amd64.deb",
+      "sha256": "B2D639737E9A35EFBBA212FBCA01A92197E34C5F727DE499C56A115C9909393B",
+      "portableUrl": "https://github.com/crmaris/pCUE/releases/download/v1.7.7/pCUE_1.7.7_linux-x64.tar.gz",
+      "portableSha256": "B318E05F451AA588EEA14D3A3E4EACE7A0CDEED85257CE060D7AF71C49C9801A",
       "notes": "Fixes Commander CORE EXT pump index, Avalonia hold thread crash, LinuxSensors persistence, non-blocking portable updater, and remote parity."
     },
     "musedesktop": {
