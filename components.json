@@ -21,10 +21,10 @@
       "notes": "Full codebase review hardening (PR #53): WinUSB abort/write timeout, acquisition and PicoScope teardown ownership, isolated native/CSV recording with streaming log import and crash-recovery provenance, fixed analysis percentiles and contiguous Wh integration, RTSS offset 332, per-instance PresentMon sessions and delay pinning, Authenticode RDN checks, and cross-session update locks. Self-contained Windows x64; unsigned packages."
     },
     "pcue": {
-      "version": "1.7.5",
-      "url": "https://github.com/crmaris/pCUE/releases/download/v1.7.5/pCUE_1.7.5_setup.exe",
-      "sha256": "9E3C4440C6D5C53761539EB266615A19080BBF06BB91530F17B45E5FE43E5805",
-      "notes": "Adds the RPM Logger optical tachometer as a second bench meter (Source selector; read-only towards the board, a missing reading is never 0) and restores the Cooling controllers button hidden since 1.6.9. The optical reading is not yet validated against a reference instrument. Unsigned installer; locally validated."
+      "version": "1.7.6",
+      "url": "https://github.com/crmaris/pCUE/releases/download/v1.7.6/pCUE_1.7.6_setup.exe",
+      "sha256": "82ECC79D91099E78FEC2A0689D84B492CA20433A889CC5899BC184B0FF4CBA2A",
+      "notes": "Code-audit reliability, thread-safety, remote stream, updater, CLI, and bench-validator fixes."
     },
     "win11perfwidget": {
       "version": "1.4.39",
@@ -39,12 +39,12 @@
       "notes": "Adds the method block (faganas-method/v1) to the read-only telemetry pool, with the auto-tune sweep as a checklist of its voltage points (plan.steps) for the lab live page; monitoring only, no command path, control behaviour unchanged."
     },
     "pcue-linux": {
-      "version": "1.7.4",
-      "url": "https://github.com/crmaris/pCUE/releases/download/v1.7.4/pcue-linux_1.7.4_amd64.deb",
-      "sha256": "A35D2FF213705611A79F9ECB8A2FB58AB6580599B981DB8DF32C0B8959D19D29",
-      "portableUrl": "https://github.com/crmaris/pCUE/releases/download/v1.7.4/pCUE_1.7.4_linux-x64.tar.gz",
-      "portableSha256": "EF9D4CED93C6832F5A5A52C467F3ADE6F138FD4252A315C2F038DF65B86D6F43",
-      "notes": "Ubuntu/Debian x64 native desktop with bundled .NET 10. Debian scheduled updates defer while the GUI runs or recovery is pending; portable updates prepare and verify the runtime before restarting. USB control is experimental and physical Linux commissioning is pending. Be quiet IO, motherboard PWM and local acoustic leases are unavailable."
+      "version": "1.7.6",
+      "url": "https://github.com/crmaris/pCUE/releases/download/v1.7.6/pcue-linux_1.7.6_amd64.deb",
+      "sha256": "8BD67099782E130C11D208F7B9B3EDA351A370E398BA586392256294E0461E5D",
+      "portableUrl": "https://github.com/crmaris/pCUE/releases/download/v1.7.6/pCUE_1.7.6_linux-x64.tar.gz",
+      "portableSha256": "40BEF36335382607321F32FA8398B213EBF81ADD13590B0925B40883CC427D66",
+      "notes": "Fixes Commander CORE EXT pump index, Avalonia hold thread crash, LinuxSensors persistence, non-blocking portable updater, and remote parity."
     },
     "musedesktop": {
       "version": "0.1.10",
