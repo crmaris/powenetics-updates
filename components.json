@@ -15,10 +15,10 @@
       "notes": "Upgrades bundled PresentMon to 2.6.1 and ClosedXML to 0.105.1, drops legacy .NET Core 1.x shims, throttles high-rate shared telemetry bursts, switches live chart trimming to single-reset batches, splits MainWindow into focused partials, removes dead PresentMon CSV output-file and dummy BigReadings code, and expands offline unit and BigReadings layout tests."
     },
     "powenetics-v3": {
-      "version": "31.50.6",
-      "url": "https://github.com/crmaris/powenetics-updates/releases/download/v3-31.50.6/Powenetics_V3_31.50.6_win-x64_setup.exe",
-      "sha256": "953E7C3D98A8FD9ECE874DE490019693DBBC5CDACD30C99A0C372860E6587FD7",
-      "notes": "Direct code audit hardening (PR #58): WinUSB active-I/O handle ref-counting and ArrayPool buffers, 20 Hz high-rate power monitoring throttle and reflection cache, HTTPS-only redirect and mandatory SHA-256 checks in updater/PawnIO, invariant timestamps and single-line .log trailer sanitization, locked/batched telemetry snapshots, relay/calibration concurrency guards, PicoScope UI close-retry, and CLI running-app detection fix. Self-contained Windows x64; unsigned packages."
+      "version": "31.50.7",
+      "url": "https://github.com/crmaris/powenetics-updates/releases/download/v3-31.50.7/Powenetics_V3_31.50.7_win-x64_setup.exe",
+      "sha256": "0F95B47D613BA25CFA2797ACEEA95D1629A87AF4C2F0142E916088EFE93760B9",
+      "notes": "Recommended improvements (PR #60): smaller packages via unused Syncfusion/package pruning, stable dependency refresh, official PresentMon 2.6.1 bundled, faster 1-4.3 kHz hot paths and O(1)-memory streaming OpenXmlWriter Excel export (blank cells for NaN), async off-UI-thread log/Excel I/O, LogFileCodec & LogAnalysisEngine extraction, GPU VRAM temperature telemetry, 30000 RPM fan cap parity, inline CLI flags, monotonic LiveTrend, and scoped RTSS mapping session. Self-contained Windows x64; unsigned packages."
     },
     "pcue": {
       "version": "1.7.7",
