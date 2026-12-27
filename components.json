@@ -9,10 +9,10 @@
   },
   "apps": {
     "powenetics-v2": {
-      "version": "22.97",
-      "url": "https://github.com/crmaris/powenetics-updates/releases/download/v2-22.97/Powenetics_V2_Setup_v22.97.exe",
-      "sha256": "1974E7480E26772A7B9545128FB6E40DCADE9B72D6EAD63E6D1D9D78288CF8CD",
-      "notes": "Code-audit bug fixes and hardening: fixes CLI option ordering, cross-volume RTSS updates, RTSS overlay GPU RAM usage toggle, dual-GPU VDDC and VRAM unit handling, GPU fan 1% High percentiles, midnight log-analysis wrap, PMD button/port/calibration lifecycle, O(n^2) FPS hot-path scans, log flush races, and Process/CTS handle leaks."
+      "version": "22.98",
+      "url": "https://github.com/crmaris/powenetics-updates/releases/download/v2-22.98/Powenetics_V2_Setup_v22.98.exe",
+      "sha256": "F972A0650D9A76C9DCFC92F5B31A31EED086AF33B16704604470927D30B2D558",
+      "notes": "Upgrades bundled PresentMon to 2.6.1 and ClosedXML to 0.105.1, drops legacy .NET Core 1.x shims, throttles high-rate shared telemetry bursts, switches live chart trimming to single-reset batches, splits MainWindow into focused partials, removes dead PresentMon CSV output-file and dummy BigReadings code, and expands offline unit and BigReadings layout tests."
     },
     "powenetics-v3": {
       "version": "31.50.6",
