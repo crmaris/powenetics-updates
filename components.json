@@ -24,7 +24,7 @@
       "version": "1.7.7",
       "url": "https://github.com/crmaris/pCUE/releases/download/v1.7.7/pCUE_1.7.7_setup.exe",
       "sha256": "4782BA66F679A389F951C8FFCDBCCEEAF55C6C048A41B6961960D0B551EB32DA",
-      "notes": "Code-audit reliability, thread-safety, remote stream, updater, CLI, and bench-validator fixes."
+      "notes": "Decomposes MainWindow into focused partial classes and services (CpuMonitorService, RunStatSet, LocalUiStateStore), adds visible remote SSE staleness age, and refreshes UI labels and documentation."
     },
     "win11perfwidget": {
       "version": "1.4.39",
@@ -44,7 +44,7 @@
       "sha256": "B2D639737E9A35EFBBA212FBCA01A92197E34C5F727DE499C56A115C9909393B",
       "portableUrl": "https://github.com/crmaris/pCUE/releases/download/v1.7.7/pCUE_1.7.7_linux-x64.tar.gz",
       "portableSha256": "B318E05F451AA588EEA14D3A3E4EACE7A0CDEED85257CE060D7AF71C49C9801A",
-      "notes": "Fixes Commander CORE EXT pump index, Avalonia hold thread crash, LinuxSensors persistence, non-blocking portable updater, and remote parity."
+      "notes": "Adds modal exit confirmation with pending recovery on failed controller restore, visible remote SSE staleness age, and updated Linux documentation."
     },
     "musedesktop": {
       "version": "0.1.10",
