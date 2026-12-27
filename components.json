@@ -9,10 +9,10 @@
   },
   "apps": {
     "powenetics-v2": {
-      "version": "22.98",
-      "url": "https://github.com/crmaris/powenetics-updates/releases/download/v2-22.98/Powenetics_V2_Setup_v22.98.exe",
-      "sha256": "F972A0650D9A76C9DCFC92F5B31A31EED086AF33B16704604470927D30B2D558",
-      "notes": "Upgrades bundled PresentMon to 2.6.1 and ClosedXML to 0.105.1, drops legacy .NET Core 1.x shims, throttles high-rate shared telemetry bursts, switches live chart trimming to single-reset batches, splits MainWindow into focused partials, removes dead PresentMon CSV output-file and dummy BigReadings code, and expands offline unit and BigReadings layout tests."
+      "version": "22.99",
+      "url": "https://github.com/crmaris/powenetics-updates/releases/download/v2-22.99/Powenetics_V2_Setup_v22.99.exe",
+      "sha256": "09F4E0439D096E539A62D8C151A3B359845F7A4B9C75795AA6DA04209C162267",
+      "notes": "Removes all 11 Syncfusion dependencies (-46.7 MB uncompressed / 18 Syncfusion DLLs dropped) and replaces them with a 100% native WPF Fluent Dark/Light theme engine (with Win32 DWM title-bar sync), native vector 7-segment and 8x8 dot-matrix LED digital gauges, native high-performance live power charts (O(1) appends, spike-preserving decimation, interactive range scrollbar, zoom/pan, hover crosshair), and 131-check CoreSelfTest."
     },
     "powenetics-v3": {
       "version": "31.50.7",
